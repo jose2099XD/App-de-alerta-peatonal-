@@ -1,0 +1,45 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.iml
+
+# Python & ML Datasets / Temp Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+ml/datasets/
+ml/runs/
+ml/weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.npy
+*.zip
+*.tar.gz
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/*/build/
+android/local.properties
+android/captures/
+android/.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+
+# Logs & Telemetry
+*.log
+*.csv
