@@ -1,0 +1,13 @@
+# Dataset configuration for Alerta Peatonal (4 pedestrian-safety classes)
+# Paths are configured relative to the Colab/local dataset root at runtime.
+path: ../datasets/alerta_peatonal_hybrid
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names:
+  0: obstaculo_aereo
+  1: poste_columna
+  2: vehiculo
+  3: peaton

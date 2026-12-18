@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "input_size": 320,
+  "input_dtype": "FLOAT32",
+  "input_norm": [0.0, 1.0],
+  "output_layout": "CHANNELS_FIRST_ANCHORS",
+  "output_shape": [1, 8, 2100],
+  "conf_threshold": 0.35,
+  "iou_threshold": 0.45,
+  "max_detections": 20,
+  "classes": {
+    "0": {
+      "name": "obstaculo_aereo",
+      "metric": "MAX_DIM_UPPER_ROI",
+      "warn": 0.16,
+      "danger": 0.28
+    },
+    "1": {
+      "name": "poste_columna",
+      "metric": "HEIGHT",
+      "warn": 0.42,
+      "danger": 0.68
+    },
+    "2": {
+      "name": "vehiculo",
+      "metric": "SQRT_AREA",
+      "warn": 0.38,
+      "danger": 0.58
+    },
+    "3": {
+      "name": "peaton",
+      "metric": "HEIGHT",
+      "warn": 0.42,
+      "danger": 0.68
+    }
+  }
+}
